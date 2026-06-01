@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K2 Wraps | Car Wraps & Window Tint | Utah</title>
+  <meta name="description" content="Utah's premier car wrap and window tint studio. Vinyl wraps, window tinting, chrome delete, and PPF. Salt Lake City and Wasatch Front. Book your quote today." />
+  <meta name="keywords" content="car wrap Utah, window tint Salt Lake City, vinyl wrap Utah, car wrap SLC, window tint Provo, chrome delete Utah, K2 Wraps" />
+  <meta property="og:title" content="K2 Wraps | Car Wraps & Window Tint | Utah" />
+  <meta property="og:description" content="Utah's premier car wrap and window tint studio. Salt Lake City & Wasatch Front." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black: #0a0a0a;
+      --dark: #111111;
+      --card: #181818;
+      --border: #2a2a2a;
+      --accent: #8C1A2A;
+      --accent-bright: #a82032;
+      --accent-dim: #6B1220;
+      --accent-glow: rgba(140,26,42,0.15);
+      --white: #ffffff;
+      --gray: #888888;
+      --light: #cccccc;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 5%;
+      background: rgba(10,10,10,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo img {
+      height: 44px;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--light);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--accent-bright); }
+
+    .nav-cta {
+      background: var(--accent) !important;
+      color: var(--white) !important;
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-weight: 700 !important;
+      border: 1px solid var(--accent-bright);
+    }
+
+    .nav-cta:hover {
+      background: var(--accent-bright) !important;
+      color: var(--white) !important;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 140px 5% 80px;
+      background: radial-gradient(ellipse at top center, #1a0508 0%, #0a0a0a 60%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -100px; left: 50%;
+      transform: translateX(-50%);
+      width: 900px; height: 600px;
+      background: radial-gradient(ellipse, rgba(140,26,42,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    }
+
+    .hero-logo {
+      margin-bottom: 36px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-logo img {
+      height: 90px;
+      filter: drop-shadow(0 0 30px rgba(140,26,42,0.5));
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(140,26,42,0.15);
+      border: 1px solid rgba(140,26,42,0.4);
+      color: #c44060;
+      padding: 6px 18px;
+      border-radius: 100px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 7vw, 5.5rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -2px;
+      margin-bottom: 24px;
+      max-width: 900px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 span { color: var(--accent-bright); }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--light);
+      max-width: 540px;
+      margin-bottom: 44px;
+      font-weight: 400;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+      padding: 16px 38px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s;
+      border: 1px solid var(--accent-bright);
+      box-shadow: 0 0 20px rgba(140,26,42,0.3);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-bright);
+      transform: translateY(-2px);
+      box-shadow: 0 0 32px rgba(140,26,42,0.5);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      padding: 16px 36px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      transition: all 0.2s;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent-bright);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 60px;
+      margin-top: 80px;
+      padding-top: 60px;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .stat { text-align: center; }
+
+    .stat-num {
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--accent-bright);
+      letter-spacing: -1px;
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      color: var(--gray);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 4px;
+    }
+
+    /* DIVIDER */
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent-dim), transparent);
+    }
+
+    /* SECTIONS */
+    section { padding: 100px 5%; }
+
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--accent-bright);
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 900;
+      letter-spacing: -1px;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      color: var(--gray);
+      font-size: 1.05rem;
+      max-width: 500px;
+      margin-bottom: 60px;
+    }
+
+    /* SERVICES */
+    .services { background: var(--dark); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+    }
+
+    .service-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: 0 8px 32px rgba(140,26,42,0.2);
+    }
+
+    .service-icon { font-size: 2rem; margin-bottom: 16px; }
+
+    .service-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--gray);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .service-price {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent-bright);
+    }
+
+    /* PRICING */
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .pricing-table th {
+      text-align: left;
+      padding: 14px 20px;
+      font-size: 0.78rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--gray);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pricing-table td {
+      padding: 18px 20px;
+      font-size: 0.95rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pricing-table tr:last-child td { border-bottom: none; }
+    .pricing-table tr:hover td { background: rgba(140,26,42,0.05); }
+
+    .price-range { color: var(--accent-bright); font-weight: 700; }
+
+    .pricing-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .pricing-header {
+      background: rgba(140,26,42,0.12);
+      padding: 18px 20px;
+      border-bottom: 1px solid rgba(140,26,42,0.25);
+    }
+
+    .pricing-header h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #c44060;
+    }
+
+    /* GALLERY */
+    .gallery { background: var(--black); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .gallery-placeholder {
+      aspect-ratio: 4/3;
+      background: var(--card);
+      border: 1px dashed rgba(140,26,42,0.4);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--gray);
+      font-size: 0.9rem;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .gallery-placeholder:hover {
+      border-color: var(--accent);
+      background: rgba(140,26,42,0.05);
+    }
+
+    .gallery-placeholder .icon { font-size: 2.5rem; margin-bottom: 12px; }
+
+    /* WHY US */
+    .why { background: var(--dark); }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .why-card {
+      padding: 28px;
+      background: var(--card);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      transition: border-color 0.2s;
+    }
+
+    .why-card:hover { border-color: rgba(140,26,42,0.5); }
+    .why-card .icon { font-size: 1.8rem; margin-bottom: 14px; }
+    .why-card h4 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+    .why-card p { color: var(--gray); font-size: 0.88rem; line-height: 1.6; }
+
+    /* CONTACT */
+    .contact { background: var(--black); }
+
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .contact-detail .icon { font-size: 1.4rem; margin-top: 2px; }
+
+    .contact-detail strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gray);
+      margin-bottom: 4px;
+    }
+
+    .contact-detail span { font-size: 1rem; color: var(--white); }
+
+    form { display: flex; flex-direction: column; gap: 14px; }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--white);
+      padding: 14px 18px;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      transition: border-color 0.2s;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+    input::placeholder, textarea::placeholder { color: var(--gray); }
+    select option { background: var(--dark); }
+    textarea { resize: vertical; min-height: 120px; }
+
+    .form-submit {
+      background: var(--accent);
+      color: var(--white);
+      border: none;
+      padding: 16px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s, box-shadow 0.2s;
+      font-family: 'Inter', sans-serif;
+      border: 1px solid var(--accent-bright);
+    }
+
+    .form-submit:hover {
+      background: var(--accent-bright);
+      box-shadow: 0 0 24px rgba(140,26,42,0.4);
+    }
+
+    .form-note { font-size: 0.8rem; color: var(--gray); text-align: center; }
+
+    /* FOOTER */
+    footer {
+      background: #080808;
+      border-top: 1px solid var(--border);
+      padding: 36px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-logo img { height: 34px; }
+
+    footer p { color: var(--gray); font-size: 0.82rem; }
+
+    .footer-links { display: flex; gap: 24px; }
+
+    .footer-links a {
+      color: var(--gray);
+      text-decoration: none;
+      font-size: 0.82rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--accent-bright); }
+
+    /* FORM SUCCESS */
+    .form-success {
+      display: none;
+      background: rgba(140,26,42,0.1);
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      padding: 24px;
+      text-align: center;
+      color: #c44060;
+      font-weight: 600;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      nav { padding: 14px 5%; }
+      .nav-links { display: none; }
+      .contact-wrap { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .hero-stats { gap: 32px; }
+      .hero-logo img { height: 70px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <img src="logo.png" alt="K2 Wraps" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-logo">
+      <img src="logo.png" alt="K2 Wraps" />
+    </div>
+    <div class="hero-badge">⭐ Utah's Premier Wrap Studio</div>
+    <h1>Transform Your Ride.<br /><span>Own the Road.</span></h1>
+    <p>Professional vinyl wraps, window tinting, and paint protection film. Based in Utah — serving the entire Wasatch Front.</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn-primary">Get a Free Quote</a>
+      <a href="#services" class="btn-secondary">See Services</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Satisfaction Guarantee</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">5★</div>
+        <div class="stat-label">Google Rated</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">48hr</div>
+        <div class="stat-label">Most Jobs Completed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">Utah</div>
+        <div class="stat-label">Wasatch Front Based</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-label">What We Do</div>
+    <h2 class="section-title">Every Service Your Car Needs</h2>
+    <p class="section-sub">From full custom wraps to clean tints — we do the work right the first time.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3>Full Vehicle Wrap</h3>
+        <p>Complete color change or custom design. Matte, gloss, satin, color shift — you pick the vibe. Removable and won't damage your factory paint.</p>
+        <div class="service-price">Starting at $2,500</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🪟</div>
+        <h3>Window Tinting</h3>
+        <p>Keep your interior cool, block UV rays, and add privacy. Multiple shade options from limo black to light factory tint.</p>
+        <div class="service-price">Starting at $180</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✂️</div>
+        <h3>Partial Wraps</h3>
+        <p>Hood, roof, mirrors, pillars — accent pieces that completely change your car's look without the full wrap cost.</p>
+        <div class="service-price">Starting at $400</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛡️</div>
+        <h3>Paint Protection Film</h3>
+        <p>Clear PPF guards your paint from rock chips, scratches, and road debris. Invisible protection for new or freshly painted cars.</p>
+        <div class="service-price">Starting at $300</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">⚫</div>
+        <h3>Chrome Delete</h3>
+        <p>Blackout your chrome trim, badges, door handles, and grilles for a clean, blacked-out look. One of our most requested services.</p>
+        <div class="service-price">Starting at $200</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🚐</div>
+        <h3>Fleet & Commercial</h3>
+        <p>Branded vehicles for your business. Consistent, professional wraps across your entire fleet. Volume pricing available.</p>
+        <div class="service-price">Contact for quote</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- PRICING -->
+  <section id="pricing" style="background: var(--black); padding: 100px 5%;">
+    <div class="section-label">Transparent Pricing</div>
+    <h2 class="section-title">No Surprises. Just Results.</h2>
+    <p class="section-sub">Every quote is free. Exact pricing depends on vehicle size and film selection.</p>
+
+    <div class="pricing-wrap">
+      <div class="pricing-header"><h3>🎨 Vinyl Wraps</h3></div>
+      <table class="pricing-table">
+        <thead><tr><th>Service</th><th>Standard</th><th>Premium Film</th></tr></thead>
+        <tbody>
+          <tr><td>Full Wrap — Sedan/Coupe</td><td class="price-range">$2,500–$3,200</td><td class="price-range">$3,500–$5,000+</td></tr>
+          <tr><td>Full Wrap — Truck/SUV</td><td class="price-range">$3,000–$3,800</td><td class="price-range">$4,200–$6,000+</td></tr>
+          <tr><td>Hood Wrap</td><td class="price-range">$250–$400</td><td class="price-range">$400–$600</td></tr>
+          <tr><td>Roof Wrap</td><td class="price-range">$250–$400</td><td class="price-range">$400–$600</td></tr>
+          <tr><td>Chrome Delete</td><td class="price-range">$200–$350</td><td class="price-range">$350–$500</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pricing-wrap">
+      <div class="pricing-header"><h3>🪟 Window Tinting</h3></div>
+      <table class="pricing-table">
+        <thead><tr><th>Service</th><th>Standard</th><th>Ceramic Film</th></tr></thead>
+        <tbody>
+          <tr><td>Sedan / Coupe (full)</td><td class="price-range">$180–$220</td><td class="price-range">$280–$350</td></tr>
+          <tr><td>Truck / SUV (full)</td><td class="price-range">$220–$270</td><td class="price-range">$320–$400</td></tr>
+          <tr><td>Windshield Tint Strip</td><td class="price-range">$50–$75</td><td class="price-range">$100</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pricing-wrap">
+      <div class="pricing-header"><h3>🛡️ Paint Protection Film</h3></div>
+      <table class="pricing-table">
+        <thead><tr><th>Service</th><th>Price Range</th></tr></thead>
+        <tbody>
+          <tr><td>Full Hood PPF</td><td class="price-range">$300–$600</td></tr>
+          <tr><td>Front Bumper PPF</td><td class="price-range">$250–$450</td></tr>
+          <tr><td>Full Front End</td><td class="price-range">$900–$1,500</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="color: var(--gray); font-size: 0.82rem; margin-top: 20px;">All prices are estimates. Exact quote provided after vehicle inspection. Ceramic film available as an upgrade.</p>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="section-label">Our Work</div>
+    <h2 class="section-title">Built Different.</h2>
+    <p class="section-sub">Every car that leaves our studio gets the full treatment. Follow us on TikTok and Instagram for more.</p>
+    <div class="gallery-grid">
+      <div class="gallery-placeholder">
+        <div class="icon">📸</div>
+        <div>Photos Coming Soon</div>
+        <div style="font-size:0.75rem; margin-top:6px; color: #555;">Follow @k2wrapsutah on TikTok</div>
+      </div>
+      <div class="gallery-placeholder">
+        <div class="icon">🎬</div>
+        <div>Time-Lapses on TikTok</div>
+        <div style="font-size:0.75rem; margin-top:6px; color: #555;">@k2wrapsutah</div>
+      </div>
+      <div class="gallery-placeholder">
+        <div class="icon">⭐</div>
+        <div>Client Transformations</div>
+        <div style="font-size:0.75rem; margin-top:6px; color: #555;">See our Google Reviews</div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:40px;">
+      <a href="https://www.tiktok.com/@k2wrapsutah" target="_blank" class="btn-secondary" style="display:inline-block;">Follow Us on TikTok →</a>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- WHY US -->
+  <section class="why">
+    <div class="section-label">Why K2 Wraps</div>
+    <h2 class="section-title">We Do It Right.</h2>
+    <p class="section-sub">No shortcuts. No sloppy edges. Every panel done like it's our own car.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="icon">🔥</div>
+        <h4>Heat-Gun Precision</h4>
+        <p>Every wrap is post-heated and tucked properly. No lifting edges, no bubbles. Professional-grade tools and technique.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">🧼</div>
+        <h4>Full Surface Prep</h4>
+        <p>Every car gets a clay bar and IPA wipe-down before any film touches the paint. No shortcuts on prep.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">🏔️</div>
+        <h4>Utah Built</h4>
+        <p>We know Utah sun, Utah winters, and Utah roads. Our film choices are made for this climate.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">📸</div>
+        <h4>We Document Everything</h4>
+        <p>Every job is filmed. You'll leave with content for your own social too — if you want it.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">💬</div>
+        <h4>Transparent Quotes</h4>
+        <p>You know the price before we start. No surprise fees. No upsells you didn't ask for.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">🤝</div>
+        <h4>Referral Program</h4>
+        <p>Send a friend and get $50 off your next service. Real rewards, not gimmicks.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <div class="section-label">Book Your Slot</div>
+        <h2 class="section-title">Let's Talk About Your Car.</h2>
+        <p style="color: var(--gray); margin-bottom: 40px;">Fill out the form and we'll get back to you within a few hours with a quote. No obligation.</p>
+
+        <div class="contact-detail">
+          <div class="icon">📍</div>
+          <div>
+            <strong>Location</strong>
+            <span>Utah — Wasatch Front (exact address provided at booking)</span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon">📞</div>
+          <div>
+            <strong>Phone / Text</strong>
+            <span><a href="tel:+13852211282" style="color:var(--white); text-decoration:none;">(385) 221-1282</a></span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon">📷</div>
+          <div>
+            <strong>Instagram / TikTok</strong>
+            <span><a href="https://instagram.com/k2wrapsutahutah" target="_blank" style="color: #c44060; text-decoration:none;">@k2wrapsutahutah</a></span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon">⏱️</div>
+          <div>
+            <strong>Hours</strong>
+            <span>Mon–Sat: 8am–6pm | By appointment</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <form id="quoteForm" onsubmit="submitForm(event)">
+          <div class="form-row">
+            <input type="text" placeholder="First Name" required />
+            <input type="text" placeholder="Last Name" required />
+          </div>
+          <input type="tel" placeholder="Phone Number" required />
+          <input type="email" placeholder="Email Address" />
+          <div class="form-row">
+            <input type="text" placeholder="Year (e.g. 2022)" />
+            <input type="text" placeholder="Make & Model" />
+          </div>
+          <select required>
+            <option value="" disabled selected>Service Interested In</option>
+            <option>Full Vehicle Wrap</option>
+            <option>Partial Wrap (Hood / Roof / Accent)</option>
+            <option>Window Tinting</option>
+            <option>Chrome Delete</option>
+            <option>Paint Protection Film (PPF)</option>
+            <option>Multiple Services</option>
+            <option>Fleet / Commercial</option>
+          </select>
+          <textarea placeholder="Any details — color ideas, timeline, questions..."></textarea>
+          <button type="submit" class="form-submit">Send My Quote Request →</button>
+          <p class="form-note">We respond same day, usually within a few hours.</p>
+        </form>
+        <div class="form-success" id="formSuccess">
+          ✅ Got it! We'll reach out within a few hours to lock in your appointment.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">
+      <img src="logo.png" alt="K2 Wraps" />
+    </div>
+    <p>© 2026 K2 Wraps. Utah Car Wraps & Window Tint.</p>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Book</a>
+      <a href="https://instagram.com/k2wrapsutah" target="_blank">Instagram</a>
+      <a href="https://tiktok.com/@k2wrapsutah" target="_blank">TikTok</a>
+    </div>
+  </footer>
+
+  <script>
+    function submitForm(e) {
+      e.preventDefault();
+      document.getElementById('quoteForm').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    }
+
+    const sections = document.querySelectorAll('section[id]');
+    const links = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+      links.forEach(a => {
+        a.style.color = a.getAttribute('href') === '#' + current ? '#a82032' : '';
+      });
+    });
+  </script>
+</body>
+</html>
